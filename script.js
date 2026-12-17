@@ -7,8 +7,6 @@ let getComputerChoice = () => {
         : "scissors";
 };
 
-let getHumanChoice = () => prompt("rock, paper, or scissors?");
-
 let determineWinner = (humanChoice, computerChoice) => {
     if (humanChoice === computerChoice) {
         return "Draw!";
@@ -54,13 +52,22 @@ let playRound = (humanChoice, computerChoice) => {
     console.log(determineWinner(humanChoice.toLowerCase(), computerChoice.toLowerCase()));
 };
 
-
 let rockChoiceBtn = document.querySelector(".choice-rock");
 let paperChoiceBtn = document.querySelector(".choice-paper");
 let scissorsChoiceBtn = document.querySelector(".choice-scissors");
 
 document.addEventListener("click", e => {
     if (e.target === rockChoiceBtn || e.target === paperChoiceBtn || e.target === scissorsChoiceBtn) {
-	
+	switch (e.target) {
+	case rockChoiceBtn:
+	    alert("ROCK!");
+	    break;
+	case paperChoiceBtn:
+	    alert("PAPER!");
+	    break;
+	case scissorsChoiceBtn:
+	    alert("SCISSORS!");
+	    break;
+	}
     }
 });
