@@ -70,7 +70,8 @@ let paperChoiceBtn = document.querySelector(".choice-paper");
 let scissorsChoiceBtn = document.querySelector(".choice-scissors");
 
 document.addEventListener("click", e => {
-    if (e.target === rockChoiceBtn || e.target === paperChoiceBtn || e.target === scissorsChoiceBtn) {
+    if ((e.target === rockChoiceBtn || e.target === paperChoiceBtn || e.target === scissorsChoiceBtn)
+	&& (humanScore <= 5) && (computerScore <= 5)) {
 	let humanChoice;
 	switch (e.target) {
 	case rockChoiceBtn:
