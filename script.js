@@ -58,6 +58,7 @@ let humanScore = 0;
 
 let humanScoreView = document.querySelector(".human-score");
 let computerScoreView = document.querySelector(".computer-score");
+let roundResultTab = document.querySelector("round-result");
 
 let rockChoiceBtn = document.querySelector(".choice-rock");
 let paperChoiceBtn = document.querySelector(".choice-paper");
