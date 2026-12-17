@@ -62,16 +62,18 @@ let scissorsChoiceBtn = document.querySelector(".choice-scissors");
 
 document.addEventListener("click", e => {
     if (e.target === rockChoiceBtn || e.target === paperChoiceBtn || e.target === scissorsChoiceBtn) {
+	let humanChoice;
 	switch (e.target) {
 	case rockChoiceBtn:
-	    alert("ROCK!");
+	    humanChoice = "rock";
 	    break;
 	case paperChoiceBtn:
-	    alert("PAPER!");
+	    humanChoice = "paper";
 	    break;
 	case scissorsChoiceBtn:
-	    alert("SCISSORS!");
+	    humanChoice = "scissors";
 	    break;
-	}
+	};
+	playRound(humanChoice, getComputerChoice());
     }
 });
