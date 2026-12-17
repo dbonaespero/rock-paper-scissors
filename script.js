@@ -40,16 +40,16 @@ let determineWinner = (humanChoice, computerChoice) => {
     }
 };
 
-let declareWinner = () => console.log(
+let declareTotalWinner = () =>
     humanScore > computerScore
-        ? "YOU WIN!"
-        : humanScore < computerScore
-        ? "YOU LOSE!"
-        : "DRAW!"
-);
+    ? "YOU WIN!"
+    : humanScore < computerScore
+    ? "YOU LOSE!"
+    : "DRAW!";
 
 let playRound = (humanChoice, computerChoice) => {
-    console.log(determineWinner(humanChoice.toLowerCase(), computerChoice.toLowerCase()));
+    let winner = determineWinner(humanChoice.toLowerCase(), computerChoice.toLowerCase());
+    roundResultTab.textContent = winner;
 };
 
 // sorry for this global shit
@@ -58,7 +58,7 @@ let humanScore = 0;
 
 let humanScoreView = document.querySelector(".human-score");
 let computerScoreView = document.querySelector(".computer-score");
-let roundResultTab = document.querySelector("round-result");
+let roundResultTab = document.querySelector(".round-result");
 
 let rockChoiceBtn = document.querySelector(".choice-rock");
 let paperChoiceBtn = document.querySelector(".choice-paper");
