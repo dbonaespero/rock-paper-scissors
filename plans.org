@@ -76,3 +76,4 @@ DEF-F playGame:
 - [ ] add a ~div~ for displaying results and change all of our ~console.log~'s into dom methods
 - [ ] display the running score, and announce a winner of the game once one player reaches 5 points
 - reworking old code is OK
+  

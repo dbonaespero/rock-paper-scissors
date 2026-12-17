@@ -52,6 +52,10 @@ let playRound = (humanChoice, computerChoice) => {
     console.log(determineWinner(humanChoice.toLowerCase(), computerChoice.toLowerCase()));
 };
 
+// sorry for this global shit
+let computerScore = 0;
+let humanScore = 0;
+
 let rockChoiceBtn = document.querySelector(".choice-rock");
 let paperChoiceBtn = document.querySelector(".choice-paper");
 let scissorsChoiceBtn = document.querySelector(".choice-scissors");
