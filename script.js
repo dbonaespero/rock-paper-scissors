@@ -60,3 +60,7 @@ let playGame = () => {
     let computerScore = 0;
 
 };
+
+let rockChoiceBtn = document.querySelector(".choice-rock");
+let paperChoiceBtn = document.querySelector(".choice-paper");
+let scissorsChoiceBtn = document.querySelector(".choice-scissors");
