@@ -40,7 +40,7 @@ let determineWinner = (humanChoice, computerChoice) => {
     }
 };
 
-let declareTotalWinner = () =>
+let declareTotalWinner = () => 
     humanScore > computerScore
     ? "YOU WIN!"
     : humanScore < computerScore
@@ -50,6 +50,11 @@ let declareTotalWinner = () =>
 let playRound = (humanChoice, computerChoice) => {
     let winner = determineWinner(humanChoice.toLowerCase(), computerChoice.toLowerCase());
     roundResultTab.textContent = winner;
+    humanScoreView.textContent = humanScore;
+    computerScoreView.textContent = computerScore;
+    if (humanScore === 5 || computerScore === 5) {
+	roundResultTab.textContent = declareTotalWinner();
+    }
 };
 
 // sorry for this global shit
