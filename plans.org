@@ -67,3 +67,12 @@ DEF-F playGame:
 
   CALL declareWinner
 #+END_SRC  
+
+* with gui
+** assignment (from [[https://www.theodinproject.com/lessons/foundations-revisiting-rock-paper-scissors][here]])
+- [ ] the player should be able to play the game by clicking on buttons
+- [ ] for now, remove the logic that plays 5 rounds
+- [ ] create 3 buttons, one for each selection; add an event listener to the buttons that call our ~playRound~ function with the correct ~playerSelection~ every time a button is clicked; keep the ~console.log~'s for this step
+- [ ] add a ~div~ for displaying results and change all of our ~console.log~'s into dom methods
+- [ ] display the running score, and announce a winner of the game once one player reaches 5 points
+- reworking old code is OK
