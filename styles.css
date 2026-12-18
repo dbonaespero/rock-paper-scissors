@@ -13,3 +13,7 @@ h1, h2 {
     margin: 25px;
 }
 
+.buttons-container {
+    display: flex;
+    justify-content: space-around;
+}
