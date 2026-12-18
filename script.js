@@ -62,7 +62,9 @@ let computerScore = 0;
 let humanScore = 0;
 
 let humanScoreView = document.querySelector(".human-score");
+humanScoreView.textContent = humanScore;
 let computerScoreView = document.querySelector(".computer-score");
+computerScoreView.textContent = computerScore;
 let roundResultTab = document.querySelector(".round-result");
 
 let rockChoiceBtn = document.querySelector(".choice-rock");
